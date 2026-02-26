@@ -1,5 +1,5 @@
 # Design & Inspiratie – Masonry Layout
-Dit is een website over **design, ontwerpers en hun invloed**, die ik volledig zelf heb ontworpen en geprogrammeerd als schoolproject in het secundair onderwijs.  
+Dit is een website over design, ontwerpers en hun invloed, die ik volledig zelf heb ontworpen en geprogrammeerd als project.  
 De pagina's bevatten informatie over beroemde designers zoals **J Mays, Dieter Rams, Henry Ford** en **Mike Harris**, en leggen uit wat design echt betekent.
 
 ## Over het project
