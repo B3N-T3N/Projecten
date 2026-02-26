@@ -13,11 +13,11 @@ Ik heb deze website van nul af aan opgebouwd: van het concept en de layout tot d
 - Eigen CSS voor lay-out, kleuren en typografie
 
 ## Gebruikte technologieën
-- **HTML5** voor de structuur
-- **CSS3** (flexbox, grid) voor de vormgeving en responsive design
-- **JavaScript** (AOS) voor scrollanimaties
-- **Font Awesome** voor iconen
-- **jQuery** (map aanwezig maar nog niet actief gebruikt)
+- HTML5 voor de structuur
+- CSS3 (flexbox, grid) voor de vormgeving en responsive design
+- JavaScript (AOS) voor scrollanimaties
+- Font Awesome voor iconen
+- jQuery (map aanwezig maar nog niet actief gebruikt)
 
 ## Wat ik heb geleerd
 Tijdens dit project heb ik geleerd hoe ik een volledige website plan, hoe ik HTML en CSS gestructureerd opbouw, hoe ik externe bibliotheken integreer en hoe ik zorg voor een consistente stijl. Ook het werken met mappen en bestanden (CSS, afbeeldingen) is nu veel duidelijker.
@@ -26,7 +26,3 @@ Tijdens dit project heb ik geleerd hoe ik een volledige website plan, hoe ik HTM
 - De jQuery-functionaliteit verder uitwerken
 - Meer interactieve elementen toevoegen met JavaScript
 - De galerij-pagina's uitbreiden met filters
-
----
-
-*Deze repository is openbaar gemaakt als onderdeel van een schoolopdracht.*
